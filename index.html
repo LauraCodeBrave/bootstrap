@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TinDog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1s,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJ87CqU3fGv0R6Tq8t0lJ6A2zQj4s4kP8t2F0wL+WJ7z+hYdGg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        #title, #cta {
+            background-color: #ff4c68; 
+            color: #fff;
+        }
+        .navbar-brand {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        #title .container-fluid {
+            padding: 3% 15% 7%; 
+        }
+        .container-fluid{
+          width:100vw;
+          height:100vh;
+        }
+        .big-heading {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            line-height: 1.5;
+            font-weight: 900;
+        }
+        .navbar-nav{
+            position:fixed;
+            left:500px;
+            top:30px;
+            background-color: black;
+            border-radius:50px ;
+            padding: 10px;
+            
+        }
+        .title-image {
+            width: 40%;
+            position: absolute; 
+            right: 100px; 
+            bottom:200px;
+        }
+        /* Mobile adjustments for the title section image */
+        @media (max-width: 992px) {
+            .title-image {
+                position: static;
+                width: 35%;
+                margin: 20px auto; /* Center the image on mobile */
+            }
+            #title .container-fluid {
+                 text-align: center;
+                 padding-bottom: 50px;
+            }
+        }
+        .big-heading , .p__{
+            position: relative;
+            top:100px;
+        }
+        .the_button{
+            position: relative;
+            top:100px;
+        }
+
+        /* Features Section Styling */
+        #features {
+            background-color: #fff;
+            position: relative; /* To bring it over the red background */
+        }
+        .feature-box {
+            text-align: center;
+            padding: 4.5%;
+        }
+        .icon {
+            color: #ef8172;
+            margin-bottom: 1rem;
+        }
+        .icon:hover {
+            color: #ff4c68;
+        }
+        h3 {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        p {
+            color: #8f8f8f;
+        }
+
+        /* Testimonials Section Styling */
+        #testimonials{
+            padding: 7% 15%;
+            text-align: center;
+            background-color: #ef8172;
+            color: #fff;
+            height:100vh;
+        }
+    .testimonial-image {
+            
+            border-radius: 10px;
+            margin: 20px;
+        }
+        
+        /* Style for the review text */
+        #testimonials h2 {
+            font-size: 3rem;
+            line-height: 1.5;
+            font-weight: bold;
+        }
+
+        /* Pricing Section Styling */
+        #pricing {
+            padding: 100px;
+            text-align: center;
+        }
+        .pricing-column {
+            padding: 3% 2%;
+        }
+        .card-header h3 {
+            font-size: 2rem;
+        }
+        .card-body h2 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        
+        /* Footer Styling */
+        #footer {
+            padding: 7% 15%;
+            text-align: center;
+            background-color: #ef8172;
+        }
+        .links{
+            position: relative;
+            right:500px;
+            top:50px;
+        }
+        .the_content{
+            position:relative;
+            bottom:100px;
+            color:#fd798d;
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <section id="title">
+        <div class="container-fluid">
+
+            <nav class="navbar navbar-expand-lg navbar-dark">
+               
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse fixed-top" id="navbarToggler">
+                    <ul class="navbar-nav ms-auto">
+                       <a class="navbar-brand"  href="#">tindog</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pricing">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#testimonials">Testimonials</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#footer">About</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="row">
+                <div class="col-lg-6 text-start">
+                    <h1 class="big-heading">Meet new and interesting dogs nearby.</h1>
+                    <p class="p__">Find the perfect match for your dog.</p>
+                    <div class="the_button">
+                    <button type="button" class="btn btn-dark btn-lg download-button me-2">
+                        <i class="fab fa-apple">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-apple" viewBox="0 0 16 16">
+                          <path d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"/>
+                          <path d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"/>
+                        </svg>
+                          Download
+                        </i> 
+                    </button>
+                    <button type="button" class="btn btn-outline-light btn-lg download-button">
+                        <i class="fab fa-google-play">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-google-play" viewBox="0 0 16 16">
+                          <path d="M14.222 9.374c1.037-.61 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96zm-3.595 2.116L7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055zM1 13.396V2.603L6.846 8zM1.03 1.27l6.553 6.05 3.044-2.81L3.333.215C2.39-.341 1.231.24 1.03 1.27"/>
+                          </svg>
+                          Download
+                        </i> 
+                    </button></div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <img class="title-image" src="dog.png" alt="iphone-mockup">
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="row">
+            <div class="feature-box col-lg-4 col-md-6 col-12">
+                <i class="fa-solid fa-circle-check fa-4x icon"></i>
+                <h3 class="feature-title">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-check2-circle" viewBox="0 0 16 16">
+                <path d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0"/>
+                <path d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0z"/>
+                </svg>   
+                Easy to use.</h3>
+                <p>So easy to use, even your dog could do it.</p>
+            </div>
+            
+            <div class="feature-box col-lg-4 col-md-6 col-12">
+                <i class="fa-solid fa-bullseye fa-4x icon"></i>
+                <h3 class="feature-title">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-mortarboard" viewBox="0 0 16 16">
+                <path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917zM8 8.46 1.758 5.965 8 3.052l6.242 2.913z"/>
+                <path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466zm-.068 1.873.22-.748 3.496 1.311a.5.5 0 0 0 .352 0l3.496-1.311.22.748L8 12.46z"/>
+                </svg>   
+                Elite Clientele.</h3>
+                <p>We have all the dogs, the greatest dogs.</p>
+            </div>
+
+            <div class="feature-box col-lg-4 col-md-6 col-12">
+                <i class="fa-solid fa-heart fa-4x icon"></i>
+                <h3 class="feature-title">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-through-heart" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M2.854 15.854A.5.5 0 0 1 2 15.5V14H.5a.5.5 0 0 1-.354-.854l1.5-1.5A.5.5 0 0 1 2 11.5h1.793l.53-.53c-.771-.802-1.328-1.58-1.704-2.32-.798-1.575-.775-2.996-.213-4.092C3.426 2.565 6.18 1.809 8 3.233c1.25-.98 2.944-.928 4.212-.152L13.292 2 12.147.854A.5.5 0 0 1 12.5 0h3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-.854.354L14 2.707l-1.006 1.006c.236.248.44.531.6.845.562 1.096.585 2.517-.213 4.092-.793 1.563-2.395 3.288-5.105 5.08L8 13.912l-.276-.182a22 22 0 0 1-2.685-2.062l-.539.54V14a.5.5 0 0 1-.146.354zm2.893-4.894A20.4 20.4 0 0 0 8 12.71c2.456-1.666 3.827-3.207 4.489-4.512.679-1.34.607-2.42.215-3.185-.817-1.595-3.087-2.054-4.346-.761L8 4.62l-.358-.368c-1.259-1.293-3.53-.834-4.346.761-.392.766-.464 1.845.215 3.185.323.636.815 1.33 1.519 2.065l1.866-1.867a.5.5 0 1 1 .708.708z"/>
+                </svg>
+                Guaranteed to Work.</h3>
+                <p>Find the love of your dog's life or your money back.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div id="testimonial-carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <h2>"My dog found his best friend on TinDog!"</h2>
+                    <img class="testimonial-image d-block mx-auto w-100" style="width:70px; height:450px; object-fit: cover;" src="https://www.dogster.com/wp-content/uploads/2024/04/two-dogs-in-the-living-room_New-Africa_Shutterstock.jpg" alt="dog-profile">
+                    <em>Bella</em>
+                </div>
+                
+                <div class="carousel-item">
+                    <h2>"No more lonely walks!"</h2>
+                    <img class="testimonial-image d-block w-100 mx-auto" style="width:70px; height:450px; object-fit: cover;" src="https://www.dogtipper.com/wp-content/uploads/2019/08/tiki-barli-park-yucky-puppy-sunset-edited.jpg" alt="dog-profile">
+                    <em>Maximus</em>
+                </div>
+                
+                <div class="carousel-item">
+                    <h2>"Perfect matches every time."</h2>
+                    <img class="testimonial-image d-block w-100 mx-auto" style="width:70px; height:450px; object-fit: cover;" src="https://media.istockphoto.com/id/627966690/photo/two-dogs-in-the-city.jpg?s=612x612&w=0&k=20&c=6Fj5qtEH9vs7ojnyfjF1mOgEA_i63rzAQtjtuVuw37A=" alt="dog-profile">
+                    <em>Lucy</em>
+                </div>
+                
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonial-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonial-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <h2 class="section-heading">A Plan for Every Dog's Needs</h2>
+        <p>Simple and affordable price plans for you and your dog.</p>
+        
+        <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+            
+            <div class="pricing-column col-md-4 col-sm-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <h3>Chihuahua</h3>
+                    </div>
+                    <div class="card-body">
+                        <h2>Free</h2>
+                        <p>5 Matches Per Day</p>
+                        <p>10 Messages Per Day</p>
+                        <p>Unlimited App Usage</p>
+                        <button type="button" class="w-100 btn btn-lg btn-outline-dark mt-auto">Sign Up for Free</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-column col-md-4 col-sm-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <h3>Labrador</h3>
+                    </div>
+                    <div class="card-body">
+                        <h2>$15 / mo</h2>
+                        <p>**Unlimited Matches**</p>
+                        <p>**Unlimited Messaging**</p>
+                        <p>Unlimited App Usage</p>
+                        <button type="button" class="w-100 btn btn-lg btn-dark mt-auto">Get Started</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-column col-md-4 col-sm-12 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <h3>Mastiff</h3>
+                    </div>
+                    <div class="card-body">
+                        <h2>$29 / mo</h2>
+                        <p>**Priority Listing**</p>
+                        <p>**Unlimited Matches & Messaging**</p>
+                        <p>Unlimited App Usage</p>
+                        <button type="button" class="w-100 btn btn-lg btn-dark mt-auto">Contact Us</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+      <div class="links">
+        <div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+            </svg> tindog_dogs
+        </div>
+        <br>
+        <div>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+        <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+        </svg>The_tindog
+        </div>
+        <br>
+        <div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+            </svg>The TinDog
+        </div>
+        </div>
+
+        <div class="the_content">
+           <p>Home</p>
+           <p>Features</p>
+           <p>Testimonial</p>
+           <p>Pricing</p>
+           <p>About</p>
+        </div>
+
+        <p class="text-center">© 2025 TinDog – All Rights Reserved</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
